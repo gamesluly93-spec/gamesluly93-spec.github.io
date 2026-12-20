@@ -1,29 +1,94 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Luly Games — jogos de estratégia e diversão para Android.">
-  <title>Luly Games | Jogos para Android</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luly Games</title>
   <style>
-    :root { color-scheme: dark; font-family: system-ui, -apple-system, Segoe UI, sans-serif; }
-    * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; color: #f7f3ff; background: radial-gradient(circle at 20% 10%, #5c2b91, #210f3d 55%, #120824); padding: 32px; }
-    main { max-width: 680px; text-align: center; }
-    h1 { font-size: clamp(2.8rem, 8vw, 5rem); letter-spacing: .02em; margin: 0 0 12px; }
-    p { font-size: 1.1rem; line-height: 1.65; color: #e1d7f5; }
-    .pill { display: inline-block; margin-top: 22px; border: 1px solid #a88bce; padding: 12px 18px; border-radius: 100px; }
-    a { color: #f6cc69; }
-    footer { margin-top: 48px; color: #c5b2de; font-size: .85rem; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #4b1f7a, #160028);
+      color: white;
+      text-align: center;
+      padding: 24px;
+    }
+
+    .container {
+      max-width: 700px;
+    }
+
+    h1 {
+      font-size: 64px;
+      margin-bottom: 18px;
+      font-weight: 700;
+    }
+
+    p {
+      font-size: 22px;
+      line-height: 1.6;
+      margin-bottom: 18px;
+      color: #f2eaff;
+    }
+
+    .contact {
+      margin-top: 28px;
+      font-size: 20px;
+    }
+
+    a {
+      color: #ffd88a;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      margin-top: 28px;
+      font-size: 16px;
+      color: #d8c8f2;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 46px;
+      }
+
+      p {
+        font-size: 18px;
+      }
+
+      .contact {
+        font-size: 18px;
+      }
+    }
   </style>
 </head>
 <body>
-  <main>
-    <h1>🎮 Luly Games</h1>
-    <p>Jogos feitos para desafiar, divertir e criar novas aventuras.</p>
-    <p class="pill">Guerra dos Mundos • Estratégia e conquistas</p>
-    <p>Contato: <a href="mailto:gamesluly93@gmail.com">gamesluly93@gmail.com</a></p>
-    <footer>© Luly Games</footer>
-  </main>
+  <div class="container">
+    <h1>Luly Games</h1>
+    <p>Estúdio independente de jogos para Android.</p>
+    <p>Criamos experiências divertidas, estratégicas e desafiadoras para todos os tipos de jogadores.</p>
+
+    <div class="contact">
+      Contato: <a href="mailto:gamesluly93@gmail.com">gamesluly93@gmail.com</a>
+    </div>
+
+    <div class="footer">
+      © Luly Games
+    </div>
+  </div>
 </body>
 </html>
